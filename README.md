@@ -1,9 +1,5 @@
 # Remote Work Intelligence: Employee Productivity and Workplace Experience (2020-2021)
 
-**Programme:** AnalystLab Africa, Experience Lab Internship, Week 7
-**Track:** A, Data Analytics
-**Author:** Oluwapelumi Shomoye
-
 ## Purpose
 
 This project turns two remote-working survey files (2020 and 2021) into an interactive Power BI dashboard. It helps HR teams and workplace strategy staff see how much remote working employees report, how much they would prefer, how they rate their own productivity, what gets in the way, and how employers handle hybrid work.
@@ -70,7 +66,4 @@ Survey year, Metro/Regional and organisation size slicers are available on the p
 * Several 2021 questions were only asked of some people (hybrid workers, managers, employers that require attendance), so their results describe those groups only.
 * Small groups (for example Mining, Agriculture, and the 65+ age group) give unreliable averages.
 
-## Privacy
-
-Only grouped fields are used (age groups instead of birth years). Response IDs are survey identifiers and are not linked to any person. Gender categories with very few respondents are combined.
 
