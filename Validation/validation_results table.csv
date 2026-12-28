@@ -1,0 +1,64 @@
+KPI,Year,Denominator (who is counted),Python value,Power BI value,Unit,Difference,Result
+Total survey respondents,2020+2021,All rows in both files,3019.0,3019.0,count,0.0,MATCH
+Respondents 2020,2020,All rows,1507.0,1507.0,count,0.0,MATCH
+Respondents 2021,2021,All rows,1512.0,1512.0,count,0.0,MATCH
+Remote participation (reported time above 0%),2020,"Answered, last 3 months",97.9,97.9,%,0.0,MATCH
+Remote participation (reported time above 0%),2021,"Answered, this year",90.3,90.3,%,0.0,MATCH
+Future preference: None (0%),2020,Answered the question,6.5,,%,,Python only (no dashboard value)
+Future preference: None (0%),2021,Answered the question,7.3,,%,,Python only (no dashboard value)
+Future preference: Under half (1-49%),2020,Answered the question,31.7,31.7,%,0.0,MATCH
+Future preference: Under half (1-49%),2021,Answered the question,32.3,32.3,%,0.0,MATCH
+Future preference: Half (50%),2020,Answered the question,22.2,22.2,%,0.0,MATCH
+Future preference: Half (50%),2021,Answered the question,18.5,18.5,%,0.0,MATCH
+Future preference: Majority (over 50%),2020,Answered the question,39.7,39.7,%,0.0,MATCH
+Future preference: Majority (over 50%),2021,Answered the question,42.0,42.0,%,0.0,MATCH
+Answered future-preference question,2020,Non-blank answers,1371.0,,count,,Python only (no dashboard value)
+Answered future-preference question,2021,Non-blank answers,1512.0,,count,,Python only (no dashboard value)
+Prefer more remote time than reported,2020,Both answers present (last 3 months),25.1,,%,,Python only (no dashboard value)
+Prefer more remote time than reported,2021,Both answers present (this year),34.7,,%,,Python only (no dashboard value)
+Self-reported productivity: More productive,2020,Answered,53.5,53.5,%,0.0,MATCH
+Self-reported productivity: More productive,2021,Answered,63.9,63.9,%,0.0,MATCH
+Self-reported productivity: About the same,2020,Answered,29.0,29.0,%,0.0,MATCH
+Self-reported productivity: About the same,2021,Answered,21.8,21.8,%,0.0,MATCH
+Self-reported productivity: Less productive,2020,Answered,17.5,17.5,%,0.0,MATCH
+Self-reported productivity: Less productive,2021,Answered,14.3,14.3,%,0.0,MATCH
+Agree: Organisation encouraged remote working,2020,Answered (last 3 months),76.4,76.4,%,0.0,MATCH
+Agree: Organisation encouraged remote working,2021,Answered (last 6 months),62.8,62.8,%,0.0,MATCH
+Agree: Organisation was well prepared,2020,Answered (last 3 months),76.6,76.6,%,0.0,MATCH
+Agree: Organisation was well prepared,2021,Answered (last 6 months),69.1,69.1,%,0.0,MATCH
+Agree: Common for people to work remotely,2020,Answered (last 3 months),76.5,76.5,%,0.0,MATCH
+Agree: Common for people to work remotely,2021,Answered (last 6 months),67.1,67.1,%,0.0,MATCH
+Agree: Easy to get permission,2020,Answered (last 3 months),80.5,80.5,%,0.0,MATCH
+Agree: Easy to get permission,2021,Answered (last 6 months),69.4,69.4,%,0.0,MATCH
+Agree: Could easily collaborate remotely,2020,Answered (last 3 months),77.3,77.3,%,0.0,MATCH
+Agree: Could easily collaborate remotely,2021,Answered (last 6 months),69.8,69.8,%,0.0,MATCH
+Agree: Would recommend remote working,2020,Answered (last 3 months),75.3,75.3,%,0.0,MATCH
+Agree: Employer's remote policy suits me,2021,Answered,68.5,68.5,%,0.0,MATCH
+Agree: Feel better on remote days,2021,Answered,59.5,59.5,%,0.0,MATCH
+Agree: More active on remote days,2021,Answered,56.9,56.9,%,0.0,MATCH
+Employer changed remote policy: Yes,2021,All 2021 respondents,72.9,72.9,%,0.0,MATCH
+Employer requires workplace attendance: Yes,2021,All 2021 respondents,50.4,50.4,%,0.0,MATCH
+Employer requires workplace attendance: No,2021,All 2021 respondents,36.5,36.5,%,0.0,MATCH
+Employer requires workplace attendance: Unsure,2021,All 2021 respondents,13.1,13.1,%,0.0,MATCH
+"Worked partly remote, partly at workplace: Yes",2021,All 2021 respondents,60.9,,%,,Python only (no dashboard value)
+Hybrid questions answered (frequency),2021,Only those who said Yes to hybrid,921.0,,count,,Python only (no dashboard value)
+Attendance-share question answered,2021,Only those whose employer requires attendance,762.0,,count,,Python only (no dashboard value)
+Hybrid frequency: Under half (1-49%),2021,Hybrid workers who answered,65.5,65.5,%,0.0,MATCH
+Hybrid frequency: Half (50%),2021,Hybrid workers who answered,14.5,14.5,%,0.0,MATCH
+Hybrid frequency: Majority (over 50%),2021,Hybrid workers who answered,20.0,20.0,%,0.0,MATCH
+Preferred hybrid frequency: Under half (1-49%),2021,Hybrid workers who answered,55.7,55.7,%,0.0,MATCH
+Preferred hybrid frequency: Half (50%),2021,Hybrid workers who answered,20.0,20.0,%,0.0,MATCH
+Preferred hybrid frequency: Majority (over 50%),2021,Hybrid workers who answered,24.3,24.3,%,0.0,MATCH
+Feeling about employer's policy: Strongly Positive,2021,All who answered,35.6,35.6,%,0.0,MATCH
+Feeling about employer's policy: Somewhat Positive,2021,All who answered,33.9,33.9,%,0.0,MATCH
+Feeling about employer's policy: Neither positive nor negative,2021,All who answered,19.6,19.6,%,0.0,MATCH
+Feeling about employer's policy: Somewhat Negative,2021,All who answered,7.1,7.1,%,0.0,MATCH
+Feeling about employer's policy: Strongly Negative,2021,All who answered,3.7,3.7,%,0.0,MATCH
+Average remote-day hours: commuting and preparing,2020,Valid answers only (0 to 24 hours),0.7,0.6,hours,0.1,MATCH
+Average remote-day hours: working,2020,Valid answers only (0 to 24 hours),7.8,7.8,hours,0.0,MATCH
+Average remote-day hours: commuting and preparing,2021,Valid answers only (0 to 24 hours),1.2,1.2,hours,0.0,MATCH
+Average remote-day hours: working,2021,Valid answers only (0 to 24 hours),8.1,8.1,hours,0.0,MATCH
+Barrier chosen most significant: Lack of motivation,2020,Times shown,36.7,36.7,%,0.0,MATCH
+Barrier chosen most significant: Feeling left out and/or isolated,2020,Times shown,25.9,25.9,%,0.0,MATCH
+Barrier chosen least significant: Lack of motivation,2020,Times shown,39.9,39.9,%,0.0,MATCH
+Barrier chosen least significant: Caring responsibilities,2020,Times shown,27.0,27.0,%,0.0,MATCH

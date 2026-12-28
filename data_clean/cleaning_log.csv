@@ -1,0 +1,12 @@
+decision,reason
+Added survey_year to both datasets,Needed to tell the surveys apart
+Removed extra and trailing spaces from column names and answers,Prevents identical answers being counted as different
+Renamed key columns to short names (by position),Question text is too long to use in code and Power BI
+Checked duplicate Response IDs inside each file (none found); IDs not matched across years,Required data-quality check
+"Standardised industry, organisation size and gender labels across years",Labels meant the same thing but were written differently
+Derived broad occupation for 2021 from the detailed occupation,Only the detailed version existed in 2021
+"Converted percentage answers to numbers ('Less than 10%' = 5, 'Rarely or never' = 0)",Needed numbers for averages and comparison
+Created self-reported productivity score and group,"Productivity is self-reported, not measured output"
+Created age groups; ages above 90 set to missing,Privacy and easier filtering
+Set impossible daily hours to missing; rows with a daily total above 24 hours set to missing,Prevents impossible values affecting averages
+Left missing values as missing; percentages use the respondents who were asked,Avoids counting missing answers as negative responses

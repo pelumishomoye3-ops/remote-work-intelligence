@@ -1,0 +1,9 @@
+Topic,2020 column,2021 column,Comparable?,Note
+Future preference (COVID cured),pref_future,pref_future,Yes,Same wording
+Self-reported remote productivity,productivity_remote,productivity_remote,Yes,Same wording; self-reported
+Demographics and job profile,"age_group, gender, industry, occupation, org_size, household, metro_regional, manages_people",same,Yes,After label standardising
+Daily hours (4 shared activities),wp_/rm_ hours,wp_/rm_ hours,With caution,2021 also has sleep and adds to 24 hours
+"Agreement statements (support, collaboration)",*_3m,*_6m,With caution,Reference period 3 months vs 6 months
+Remote time reported,remote_time_last_year / last_3m,remote_time_q4_2020 / this_year,No,Different reference periods
+Barriers,most/least significant (best-worst),improved/worsened,No,Different question formats
+"Employer policy, hybrid, pay cut, managers",not asked,2021 columns,2021 only,No 2020 equivalent

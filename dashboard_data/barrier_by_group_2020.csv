@@ -1,0 +1,183 @@
+barrier,most_count,least_count,most_%,least_%,net_%,group_type,group,respondents
+I have tasks that can't be done remotely,253,122,29.7,10.7,19.0,metro_regional,Regional,284
+Difficulty collaborating remotely,298,113,21.0,9.9,11.1,metro_regional,Regional,284
+Connectivity (internet connection),257,165,22.6,14.5,8.1,metro_regional,Regional,284
+Cyber security,178,135,15.7,11.9,3.8,metro_regional,Regional,284
+Management discourages remote working,220,190,19.4,16.7,2.7,metro_regional,Regional,284
+"IT equipment (computer, printer, etc.)",256,174,18.0,15.3,2.7,metro_regional,Regional,284
+Feeling left out and/or isolated,254,250,22.4,22.0,0.4,metro_regional,Regional,284
+Lack of motivation,423,442,37.2,38.9,-1.7,metro_regional,Regional,284
+My organisation's software and systems,74,119,8.7,10.5,-1.8,metro_regional,Regional,284
+Poor management,140,162,12.3,14.3,-2.0,metro_regional,Regional,284
+Lack of remote working skills,83,174,7.3,15.3,-8.0,metro_regional,Regional,284
+"My living situation (e.g. location, home size, who I live with)",148,244,13.0,21.5,-8.5,metro_regional,Regional,284
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",107,254,12.6,22.4,-9.8,metro_regional,Regional,284
+Caring responsibilities,149,296,10.5,26.1,-15.6,metro_regional,Regional,284
+Difficulty collaborating remotely,1465,507,24.0,10.4,13.6,metro_regional,Metro,1223
+I have tasks that can't be done remotely,818,624,22.3,12.8,9.5,metro_regional,Metro,1223
+Feeling left out and/or isolated,1307,885,26.7,18.1,8.6,metro_regional,Metro,1223
+"IT equipment (computer, printer, etc.)",1043,754,17.1,15.4,1.7,metro_regional,Metro,1223
+Management discourages remote working,886,802,18.1,16.4,1.7,metro_regional,Metro,1223
+Cyber security,637,570,13.0,11.7,1.3,metro_regional,Metro,1223
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",661,842,18.0,17.2,0.8,metro_regional,Metro,1223
+Connectivity (internet connection),898,895,18.4,18.3,0.1,metro_regional,Metro,1223
+My organisation's software and systems,406,617,11.1,12.6,-1.5,metro_regional,Metro,1223
+Poor management,558,708,11.4,14.5,-3.1,metro_regional,Metro,1223
+Lack of motivation,1788,1964,36.5,40.1,-3.6,metro_regional,Metro,1223
+"My living situation (e.g. location, home size, who I live with)",771,1010,15.8,20.6,-4.8,metro_regional,Metro,1223
+Lack of remote working skills,433,718,8.9,14.7,-5.8,metro_regional,Metro,1223
+Caring responsibilities,559,1334,9.1,27.3,-18.2,metro_regional,Metro,1223
+I have tasks that can't be done remotely,320,170,28.1,11.2,16.9,org_size,Between 20 and 199,380
+Difficulty collaborating remotely,414,167,21.8,11.0,10.8,org_size,Between 20 and 199,380
+Management discourages remote working,347,221,22.8,14.5,8.3,org_size,Between 20 and 199,380
+Cyber security,186,156,12.2,10.3,1.9,org_size,Between 20 and 199,380
+Feeling left out and/or isolated,360,338,23.7,22.2,1.5,org_size,Between 20 and 199,380
+Connectivity (internet connection),258,264,17.0,17.4,-0.4,org_size,Between 20 and 199,380
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",186,261,16.3,17.2,-0.9,org_size,Between 20 and 199,380
+My organisation's software and systems,125,187,11.0,12.3,-1.3,org_size,Between 20 and 199,380
+Poor management,199,219,13.1,14.4,-1.3,org_size,Between 20 and 199,380
+"IT equipment (computer, printer, etc.)",281,270,14.8,17.8,-3.0,org_size,Between 20 and 199,380
+"My living situation (e.g. location, home size, who I live with)",241,306,15.9,20.1,-4.2,org_size,Between 20 and 199,380
+Lack of motivation,562,644,37.0,42.4,-5.4,org_size,Between 20 and 199,380
+Lack of remote working skills,112,254,7.4,16.7,-9.3,org_size,Between 20 and 199,380
+Caring responsibilities,209,343,11.0,22.6,-11.6,org_size,Between 20 and 199,380
+I have tasks that can't be done remotely,69,42,25.3,11.5,13.8,org_size,Between 1 and 4,91
+Cyber security,77,40,21.2,11.0,10.2,org_size,Between 1 and 4,91
+Connectivity (internet connection),91,58,25.0,15.9,9.1,org_size,Between 1 and 4,91
+"IT equipment (computer, printer, etc.)",94,43,20.7,11.8,8.9,org_size,Between 1 and 4,91
+Difficulty collaborating remotely,87,39,19.1,10.7,8.4,org_size,Between 1 and 4,91
+My organisation's software and systems,25,22,9.2,6.0,3.2,org_size,Between 1 and 4,91
+Feeling left out and/or isolated,85,88,23.4,24.2,-0.8,org_size,Between 1 and 4,91
+Lack of motivation,145,151,39.8,41.5,-1.7,org_size,Between 1 and 4,91
+Management discourages remote working,58,66,15.9,18.1,-2.2,org_size,Between 1 and 4,91
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",42,77,15.4,21.2,-5.8,org_size,Between 1 and 4,91
+Lack of remote working skills,23,47,6.3,12.9,-6.6,org_size,Between 1 and 4,91
+"My living situation (e.g. location, home size, who I live with)",53,84,14.6,23.1,-8.5,org_size,Between 1 and 4,91
+Poor management,17,64,4.7,17.6,-12.9,org_size,Between 1 and 4,91
+Caring responsibilities,44,89,9.7,24.5,-14.8,org_size,Between 1 and 4,91
+Difficulty collaborating remotely,908,277,24.6,9.4,15.2,org_size,More than 200,739
+Feeling left out and/or isolated,813,506,27.5,17.1,10.4,org_size,More than 200,739
+I have tasks that can't be done remotely,485,395,21.9,13.4,8.5,org_size,More than 200,739
+"IT equipment (computer, printer, etc.)",685,447,18.5,15.1,3.4,org_size,More than 200,739
+Connectivity (internet connection),592,538,20.0,18.2,1.8,org_size,More than 200,739
+Cyber security,384,339,13.0,11.5,1.5,org_size,More than 200,739
+Management discourages remote working,513,505,17.4,17.1,0.3,org_size,More than 200,739
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",392,537,17.7,18.2,-0.5,org_size,More than 200,739
+My organisation's software and systems,240,349,10.8,11.8,-1.0,org_size,More than 200,739
+Poor management,348,382,11.8,12.9,-1.1,org_size,More than 200,739
+Lack of motivation,1048,1169,35.5,39.5,-4.0,org_size,More than 200,739
+Lack of remote working skills,264,432,8.9,14.6,-5.7,org_size,More than 200,739
+"My living situation (e.g. location, home size, who I live with)",431,619,14.6,20.9,-6.3,org_size,More than 200,739
+Caring responsibilities,287,895,7.8,30.3,-22.5,org_size,More than 200,739
+Difficulty collaborating remotely,287,101,24.5,10.8,13.7,org_size,Between 5 and 19,234
+I have tasks that can't be done remotely,165,102,23.5,10.9,12.6,org_size,Between 5 and 19,234
+Feeling left out and/or isolated,255,146,27.2,15.6,11.6,org_size,Between 5 and 19,234
+"IT equipment (computer, printer, etc.)",189,131,16.2,14.0,2.2,org_size,Between 5 and 19,234
+Management discourages remote working,159,152,17.0,16.2,0.8,org_size,Between 5 and 19,234
+Cyber security,133,130,14.2,13.9,0.3,org_size,Between 5 and 19,234
+Lack of motivation,353,359,37.7,38.4,-0.7,org_size,Between 5 and 19,234
+Connectivity (internet connection),146,163,15.6,17.4,-1.8,org_size,Between 5 and 19,234
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",109,176,15.5,18.8,-3.3,org_size,Between 5 and 19,234
+Lack of remote working skills,94,128,10.0,13.7,-3.7,org_size,Between 5 and 19,234
+My organisation's software and systems,80,150,11.4,16.0,-4.6,org_size,Between 5 and 19,234
+Poor management,116,164,12.4,17.5,-5.1,org_size,Between 5 and 19,234
+"My living situation (e.g. location, home size, who I live with)",139,201,14.9,21.5,-6.6,org_size,Between 5 and 19,234
+Caring responsibilities,115,237,9.8,25.3,-15.5,org_size,Between 5 and 19,234
+Connectivity (internet connection),68,37,27.0,14.7,12.3,org_size,Sole trader / only employee,63
+Lack of motivation,103,83,40.9,32.9,8.0,org_size,Sole trader / only employee,63
+Difficulty collaborating remotely,67,36,21.3,14.3,7.0,org_size,Sole trader / only employee,63
+"My living situation (e.g. location, home size, who I live with)",55,44,21.8,17.5,4.3,org_size,Sole trader / only employee,63
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",39,45,20.6,17.9,2.7,org_size,Sole trader / only employee,63
+I have tasks that can't be done remotely,32,37,16.9,14.7,2.2,org_size,Sole trader / only employee,63
+"IT equipment (computer, printer, etc.)",50,37,15.9,14.7,1.2,org_size,Sole trader / only employee,63
+Cyber security,35,40,13.9,15.9,-2.0,org_size,Sole trader / only employee,63
+My organisation's software and systems,10,28,7.9,11.1,-3.2,org_size,Sole trader / only employee,63
+Lack of remote working skills,23,31,9.1,12.3,-3.2,org_size,Sole trader / only employee,63
+Feeling left out and/or isolated,48,57,19.0,22.6,-3.6,org_size,Sole trader / only employee,63
+Management discourages remote working,29,48,11.5,19.0,-7.5,org_size,Sole trader / only employee,63
+Poor management,18,41,7.1,16.3,-9.2,org_size,Sole trader / only employee,63
+Caring responsibilities,53,66,16.8,26.2,-9.4,org_size,Sole trader / only employee,63
+Difficulty collaborating remotely,449,135,23.7,8.9,14.8,age_group,45-54,379
+I have tasks that can't be done remotely,278,192,24.5,12.7,11.8,age_group,45-54,379
+Feeling left out and/or isolated,420,275,27.7,18.1,9.6,age_group,45-54,379
+Management discourages remote working,280,243,18.5,16.0,2.5,age_group,45-54,379
+Connectivity (internet connection),303,270,20.0,17.8,2.2,age_group,45-54,379
+Cyber security,222,192,14.6,12.7,1.9,age_group,45-54,379
+"IT equipment (computer, printer, etc.)",304,239,16.0,15.8,0.2,age_group,45-54,379
+Poor management,166,194,10.9,12.8,-1.9,age_group,45-54,379
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",188,288,16.5,19.0,-2.5,age_group,45-54,379
+My organisation's software and systems,118,197,10.4,13.0,-2.6,age_group,45-54,379
+Lack of motivation,547,611,36.1,40.3,-4.2,age_group,45-54,379
+Lack of remote working skills,113,205,7.5,13.5,-6.0,age_group,45-54,379
+"My living situation (e.g. location, home size, who I live with)",236,350,15.6,23.1,-7.5,age_group,45-54,379
+Caring responsibilities,166,399,8.8,26.3,-17.5,age_group,45-54,379
+Difficulty collaborating remotely,384,185,20.2,12.2,8.0,age_group,35-44,380
+I have tasks that can't be done remotely,241,220,21.1,14.5,6.6,age_group,35-44,380
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",240,237,21.1,15.6,5.5,age_group,35-44,380
+Feeling left out and/or isolated,347,275,22.8,18.1,4.7,age_group,35-44,380
+"IT equipment (computer, printer, etc.)",335,236,17.6,15.5,2.1,age_group,35-44,380
+"My living situation (e.g. location, home size, who I live with)",279,265,18.4,17.4,1.0,age_group,35-44,380
+Management discourages remote working,269,265,17.7,17.4,0.3,age_group,35-44,380
+Connectivity (internet connection),274,280,18.0,18.4,-0.4,age_group,35-44,380
+Cyber security,176,184,11.6,12.1,-0.5,age_group,35-44,380
+Poor management,205,216,13.5,14.2,-0.7,age_group,35-44,380
+Lack of motivation,562,588,37.0,38.7,-1.7,age_group,35-44,380
+My organisation's software and systems,111,198,9.7,13.0,-3.3,age_group,35-44,380
+Lack of remote working skills,144,274,9.5,18.0,-8.5,age_group,35-44,380
+Caring responsibilities,233,377,12.3,24.8,-12.5,age_group,35-44,380
+Difficulty collaborating remotely,359,143,23.7,11.8,11.9,age_group,25-34,303
+Feeling left out and/or isolated,299,227,24.7,18.7,6.0,age_group,25-34,303
+I have tasks that can't be done remotely,173,169,19.0,13.9,5.1,age_group,25-34,303
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",172,175,18.9,14.4,4.5,age_group,25-34,303
+"IT equipment (computer, printer, etc.)",277,189,18.3,15.6,2.7,age_group,25-34,303
+"My living situation (e.g. location, home size, who I live with)",215,198,17.7,16.3,1.4,age_group,25-34,303
+Management discourages remote working,187,184,15.4,15.2,0.2,age_group,25-34,303
+Poor management,167,181,13.8,14.9,-1.1,age_group,25-34,303
+My organisation's software and systems,112,166,12.3,13.7,-1.4,age_group,25-34,303
+Connectivity (internet connection),194,216,16.0,17.8,-1.8,age_group,25-34,303
+Lack of motivation,457,479,37.7,39.5,-1.8,age_group,25-34,303
+Cyber security,148,185,12.2,15.3,-3.1,age_group,25-34,303
+Lack of remote working skills,119,224,9.8,18.5,-8.7,age_group,25-34,303
+Caring responsibilities,151,294,10.0,24.3,-14.3,age_group,25-34,303
+I have tasks that can't be done remotely,351,131,29.7,8.3,21.4,age_group,55-64,394
+Difficulty collaborating remotely,498,138,25.3,8.8,16.5,age_group,55-64,394
+Feeling left out and/or isolated,448,320,28.4,20.3,8.1,age_group,55-64,394
+Cyber security,245,120,15.5,7.6,7.9,age_group,55-64,394
+Connectivity (internet connection),341,250,21.6,15.9,5.7,age_group,55-64,394
+Management discourages remote working,350,263,22.2,16.7,5.5,age_group,55-64,394
+"IT equipment (computer, printer, etc.)",338,239,17.2,15.2,2.0,age_group,55-64,394
+My organisation's software and systems,119,150,10.1,9.5,0.6,age_group,55-64,394
+Lack of remote working skills,113,172,7.2,10.9,-3.7,age_group,55-64,394
+Poor management,139,241,8.8,15.3,-6.5,age_group,55-64,394
+Lack of motivation,556,660,35.3,41.9,-6.6,age_group,55-64,394
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",144,360,12.2,22.8,-10.6,age_group,55-64,394
+"My living situation (e.g. location, home size, who I live with)",163,393,10.3,24.9,-14.6,age_group,55-64,394
+Caring responsibilities,135,503,6.9,31.9,-25.0,age_group,55-64,394
+Difficulty collaborating remotely,56,17,29.5,11.2,18.3,age_group,18-24,38
+Lack of motivation,74,53,48.7,34.9,13.8,age_group,18-24,38
+"IT equipment (computer, printer, etc.)",27,15,14.2,9.9,4.3,age_group,18-24,38
+Lack of remote working skills,20,14,13.2,9.2,4.0,age_group,18-24,38
+My organisation's software and systems,16,13,14.0,11.4,2.6,age_group,18-24,38
+Connectivity (internet connection),35,31,23.0,20.4,2.6,age_group,18-24,38
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",20,24,17.5,15.8,1.7,age_group,18-24,38
+I have tasks that can't be done remotely,20,25,17.5,16.4,1.1,age_group,18-24,38
+Cyber security,13,20,8.6,13.2,-4.6,age_group,18-24,38
+Poor management,19,28,12.5,18.4,-5.9,age_group,18-24,38
+Feeling left out and/or isolated,23,34,15.1,22.4,-7.3,age_group,18-24,38
+"My living situation (e.g. location, home size, who I live with)",24,36,15.8,23.7,-7.9,age_group,18-24,38
+Management discourages remote working,14,29,9.2,19.1,-9.9,age_group,18-24,38
+Caring responsibilities,19,41,10.0,27.0,-17.0,age_group,18-24,38
+Feeling left out and/or isolated,22,4,50.0,12.1,37.9,age_group,65+,11
+Cyber security,11,3,25.0,9.1,15.9,age_group,65+,11
+Difficulty collaborating remotely,14,2,31.8,18.2,13.6,age_group,65+,11
+"IT equipment (computer, printer, etc.)",17,8,30.9,18.2,12.7,age_group,65+,11
+Management discourages remote working,4,7,18.2,15.9,2.3,age_group,65+,11
+Lack of motivation,12,12,27.3,27.3,0.0,age_group,65+,11
+Lack of remote working skills,3,2,9.1,9.1,0.0,age_group,65+,11
+Connectivity (internet connection),8,10,18.2,22.7,-4.5,age_group,65+,11
+I have tasks that can't be done remotely,6,8,18.2,24.2,-6.0,age_group,65+,11
+Poor management,1,7,9.1,15.9,-6.8,age_group,65+,11
+My organisation's software and systems,3,10,13.6,22.7,-9.1,age_group,65+,11
+"My workspace (e.g. suitable chair, lighting, noise levels, facilities)",4,10,18.2,30.3,-12.1,age_group,65+,11
+"My living situation (e.g. location, home size, who I live with)",2,11,18.2,33.3,-15.1,age_group,65+,11
+Caring responsibilities,3,16,9.1,36.4,-27.3,age_group,65+,11
